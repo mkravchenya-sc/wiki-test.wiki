@@ -1,1 +1,1 @@
-[HOME](Home)
+[**HOME**](Home)
