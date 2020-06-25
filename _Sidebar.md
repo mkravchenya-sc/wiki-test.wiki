@@ -6,4 +6,4 @@
 
 [Page 2](Page_2)
 
-[Page 3](pages/Page_3)
+[Page 3](Page_3)
